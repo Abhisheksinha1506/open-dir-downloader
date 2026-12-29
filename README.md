@@ -2,6 +2,9 @@
 
 Interactive category-based file downloader menus, built around `wget`.
 
+
+![open-dir-downloader Architecture](docs/architecture.svg)
+
 ## Files
 
 - `download_menu.bat` — Windows batch menu version (wraps wget)
