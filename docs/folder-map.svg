@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-labelledby="t d">
+<title id="t">open-dir-downloader: file types</title>
+<desc id="d">4 files · 9 KB. .ps1 2 files; .bat 1 files; .sh 1 files.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}.bg{fill:#fff;stroke:#d0d7de}.h{font-size:21px;font-weight:700;fill:#1f2328}.s{font-size:14px;fill:#59636e}.k{font-size:14px;fill:#1f2328;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.v{font-size:13px;fill:#59636e}.t{fill:#eaeef2}.b{fill:#0969da}@media(prefers-color-scheme:dark){.bg{fill:#0d1117;stroke:#3d444d}.h,.k{fill:#f0f6fc}.s,.v{fill:#9198a1}.t{fill:#212830}.b{fill:#4493f8}}</style>
+<rect class="bg" x=".5" y=".5" width="899" height="249" rx="10"/>
+<text class="h" x="28" y="42">open-dir-downloader</text>
+<text class="s" x="28" y="66">4 files · 9 KB</text>
+<text class="s" x="28" y="94">File types</text>
+<text class="k" x="28" y="132">.ps1</text><rect class="t" x="390" y="121" width="300" height="12" rx="3"/><rect class="b" x="390" y="121" width="300.0" height="12" rx="3"/><text class="v" x="706" y="132">2 files · 6 KB</text>
+<text class="k" x="28" y="170">.bat</text><rect class="t" x="390" y="159" width="300" height="12" rx="3"/><rect class="b" x="390" y="159" width="150.0" height="12" rx="3"/><text class="v" x="706" y="170">1 file · 2 KB</text>
+<text class="k" x="28" y="208">.sh</text><rect class="t" x="390" y="197" width="300" height="12" rx="3"/><rect class="b" x="390" y="197" width="150.0" height="12" rx="3"/><text class="v" x="706" y="208">1 file · 2 KB</text>
+</svg>
